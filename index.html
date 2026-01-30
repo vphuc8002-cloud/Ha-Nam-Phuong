@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cô Gái Đến Từ Hôm Qua - Ký Ức Tình Đầu | Nguyễn Nhật Ánh</title>
+    
+    <!-- Tải Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Tải font Playfair Display cho cảm giác cổ điển, lãng mạn -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&display=swap" rel="stylesheet">
+    <!-- Icon Font Awesome (Trái tim và các biểu tượng) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+    <!-- Cấu hình Tailwind cho màu hồng lãng mạn và font -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'soft-pink': '#FEEAFA',     // Rất nhẹ, cho nền
+                        'accent-pink': '#FF4081',   // Hồng sáng, cho nút bấm
+                        'deep-rose': '#C2185B',     // Hồng đậm, cho tiêu đề
+                        'gentle-rose': '#D8628E',   // Hồng trung tính, cho đường viền
+                    },
+                    fontFamily: {
+                        sans: ['Playfair Display', 'serif'], 
+                    },
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-soft-pink font-sans text-gray-800 antialiased min-h-screen flex flex-col">
+
+    <!-- HEADER -->
+    <header class="bg-white shadow-lg sticky top-0 z-10">
+        <div class="max-w-4xl mx-auto p-4 flex justify-center items-center">
+            <h1 class="text-2xl md:text-3xl font-extrabold text-deep-rose flex items-center">
+                <i class="fas fa-heart text-accent-pink mr-3 animate-pulse"></i> 
+                KÝ ỨC CỦA MỐI TÌNH ĐẦU
+                <i class="fas fa-heart text-accent-pink ml-3 animate-pulse"></i>
+            </h1>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="max-w-4xl mx-auto p-4 flex-grow">
+        <article class="bg-white rounded-2xl shadow-2xl p-6 md:p-10 mt-6 border-4 border-gentle-rose/50 transform hover:shadow-3xl transition duration-500">
+            
+            <!-- TIÊU ĐỀ SÁCH -->
+            <div class="text-center mb-8">
+                <h2 class="text-5xl font-black text-deep-rose mb-2">CÔ GÁI ĐẾN TỪ HÔM QUA</h2>
+                <p class="text-xl text-gentle-rose italic">Tác giả: Nguyễn Nhật Ánh</p>
+                <!-- Đã loại bỏ phần đánh giá 5 sao -->
+            </div>
+
+            <!-- SECTION: CHI TIẾT SÁCH & TÓM TẮT -->
+            <section class="book-details flex flex-col md:flex-row gap-8 items-start">
+                
+                <!-- ASIDE: ẢNH BÌA -->
+                <!-- Đã thêm 'mx-auto' vào md:w-1/3 để đảm bảo ảnh bìa nằm giữa trong mọi chế độ, kể cả khi nó là một phần của flex-row -->
+                <aside class="book-cover md:w-1/3 flex-shrink-0 mx-auto">
+                    <!-- URL ảnh bìa cho sách "Cô Gái Đến Từ Hôm Qua" -->
+                    <img 
+                        src="https://www.nxbtre.com.vn/Images/Book/nxbtre_full_20092017_050942.jpg" 
+                        alt="Bìa sách Cô Gái Đến Từ Hôm Qua của Nguyễn Nhật Ánh"
+                        class="w-full max-w-xs mx-auto rounded-xl shadow-2xl border-4 border-accent-pink/50 hover:scale-105 transition duration-500"
+                        onerror="this.onerror=null; this.src='https://placehold.co/300x450/C2185B/FEEAFA?text=S%C3%81CH+NGUY%E1%BB%84N+NH%E1%BA%ACT+%C3%81NH';"
+                    >
+                    <p class="text-center mt-4 text-sm text-gray-500">Ảnh bìa chính thức (Mối tình đầu)</p>
+                </aside>
+
+                <!-- DIV: THÔNG TIN VÀ TÓM TẮT (5-10 dòng) -->
+                <div class="book-info md:w-2/3">
+                    <h3 class="text-2xl font-bold text-deep-rose border-b-2 border-gentle-rose pb-1 mb-4">
+                        <i class="fas fa-school mr-2"></i> TÓM TẮT CỐT TRUYỆN
+                    </h3>
+                    
+                    <p class="mb-4 text-justify leading-relaxed">Tiểu thuyết kể về cậu học trò tên Thuyên, người luôn tự hào về khả năng 'sát gái' của mình, nhưng lại bất ngờ gặp một cô bạn học mới tên Việt An. Cô gái này gợi lại trong Thuyên những ký ức mơ hồ về một cô bé hàng xóm tên Tiểu Li, người cậu đã quen từ thuở nhỏ.</p>
+                    <p class="mb-4 text-justify leading-relaxed">Câu chuyện là hành trình Thuyên nhận ra Việt An chính là Tiểu Li ngày xưa, và những tình cảm hồn nhiên, trong sáng thời thơ ấu dần biến thành một mối tình đầu chân thành, sâu sắc ở hiện tại. Tác phẩm là một lát cắt tuyệt đẹp về tuổi học trò, về tình bạn, và đặc biệt là sự rung động đầu đời trong trẻo, ngọt ngào mà bất kỳ ai cũng từng trải qua.</p>
+                    <p class="text-justify leading-relaxed">Sự đan xen giữa hiện tại và quá khứ, giữa Thuyên "sát gái" và Thuyên ngây thơ, đã tạo nên một cuốn truyện vừa hài hước vừa lãng mạn. Đọc sách giống như lật lại cuốn album ảnh cũ với những rung động đầu tiên vụng về, những lá thư học trò giấu kín dưới ánh nắng sân trường.</p>
+                </div>
+            </section>
+            
+            <!-- NEW SECTION: CẢM NHẬN CÁ NHÂN (3-5 dòng) -->
+            <section class="personal-review bg-white p-6 rounded-xl my-8 shadow-inner border border-accent-pink/50">
+                <h3 class="text-xl font-bold text-deep-rose mb-3 flex items-center">
+                    <i class="fas fa-comment-dots text-accent-pink mr-2"></i> CẢM NHẬN CÁ NHÂN
+                </h3>
+                <p class="italic text-gray-700 leading-relaxed text-justify">
+                    "Cô Gái Đến Từ Hôm Qua" thực sự là một cuốn vé khứ hồi đưa tôi về lại những ngày tháng học trò hồn nhiên. Tác phẩm không chỉ đơn thuần kể một câu chuyện tình yêu mà còn là lời nhắc nhở nhẹ nhàng về việc trân trọng những kỷ niệm và những người bạn cũ. Cảm xúc trong truyện rất chân thật, ngọt ngào nhưng cũng đầy những nuối tiếc đầu đời, khiến người đọc không khỏi bồi hồi khi gấp sách lại. Đây là cuốn sách nên đọc cho bất kỳ ai muốn tìm lại một chút trong trẻo của tuổi trẻ.
+                </p>
+            </section>
+            
+            <!-- NEW SECTION: ĐIỂM NHẤN ĐẶC BIỆT (3 fun facts) -->
+            <section class="fun-fact-section bg-red-100/50 p-6 rounded-xl my-8 shadow-md border-l-8 border-accent-pink">
+                <h3 class="text-xl font-bold text-deep-rose mb-3 flex items-center">
+                    <i class="fas fa-magic text-accent-pink mr-2"></i> ĐIỂM NHẤN ĐẶC BIỆT (3 Thông Tin Thú Vị)
+                </h3>
+                <ul class="list-disc pl-5 space-y-2 text-gray-700">
+                    <li>
+                        <span class="font-semibold text-deep-rose">Chuyển Thể Điện Ảnh:</span> Tác phẩm đã được đạo diễn Phan Gia Nhật Linh chuyển thể thành phim điện ảnh cùng tên vào năm 2017 và nhận được sự yêu thích lớn, góp phần lan tỏa sức hấp dẫn của truyện đến khán giả trẻ.
+                    </li>
+                    <li>
+                        <span class="font-semibold text-deep-rose">Ý Nghĩa Tiêu Đề:</span> "Cô Gái Đến Từ Hôm Qua" không chỉ là câu chuyện tình yêu mà còn là lời nhắc nhở nhẹ nhàng về việc trân trọng những ký ức tuổi thơ, bởi lẽ người mà chúng ta yêu ở hiện tại có thể chính là người đã từng bước qua cuộc đời ta từ rất lâu về trước.
+                    </li>
+                    <li>
+                        <span class="font-semibold text-deep-rose">Phong Cách Viết:</span> Nguyễn Nhật Ánh đã sử dụng ngôn ngữ gần gũi, giọng văn kể chuyện nhẹ nhàng, giàu chất thơ và ẩn chứa sự hài hước tinh tế, khiến câu chuyện trở nên duyên dáng và dễ đi vào lòng người đọc, đặc biệt là tuổi teen.
+                    </li>
+                </ul>
+            </section>
+
+            <!-- PHẦN VIDEO MỚI THÊM -->
+            <section class="video-section">
+                <h2 class="text-2xl font-semibold mb-4" style="color: var(--color-deep-sea);">Video Trailer & Cảm Hứng</h2>
+                <div class="aspect-video w-full rounded-xl overflow-hidden shadow-xl border-4" style="border-color: var(--color-sky-blue);">
+                    <iframe 
+                        class="w-full h-full"
+                        src="cogai.mp4" 
+                        title="Mắt Biếc - Official Trailer" 
+                        frameborder="0" 
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                        allowfullscreen>
+                    </iframe>
+                </div>
+                <p class="text-center text-sm mt-2 italic text-gray-500">Giới thiệu tác phẩm "CÔ GÁI ĐẾN TỪ HÔM QUA"</p>
+            </section>
+
+
+            <!-- SECTION: TRÍCH DẪN HAY (Sử dụng blockquote) -->
+            <section class="quote-section bg-soft-pink p-6 rounded-xl my-8 shadow-inner border border-gentle-rose">
+                <h3 class="text-xl font-bold text-deep-rose mb-3">
+                    <i class="fas fa-quote-left mr-2"></i> TRÍCH DẪN GÂY XÚC ĐỘNG
+                </h3>
+                <!-- Trích dẫn 1 -->
+                <blockquote class="italic text-lg text-gray-700 leading-8 mb-4 border-l-4 border-accent-pink pl-4">
+                    "Có những nỗi buồn không tên, chỉ là cảm giác trống vắng khi một điều gì đó quen thuộc bỗng dưng biến mất."
+                </blockquote>
+                <!-- Trích dẫn 2 (Mới) -->
+                <blockquote class="italic text-lg text-gray-700 leading-8 mb-4 border-l-4 border-accent-pink pl-4">
+                    "Thời gian cứ trôi đi, chúng ta cứ lớn lên, và những điều quý giá nhất thì cứ trôi vào dĩ vãng."
+                </blockquote>
+                 <!-- Trích dẫn 3 (Mới) -->
+                <blockquote class="italic text-lg text-gray-700 leading-8 mb-4 border-l-4 border-accent-pink pl-4">
+                    "Tuổi thơ đi qua mau, những câu chuyện hồn nhiên cũng theo đó mà bay đi mất. Chỉ còn lại những chiếc lá khô nằm lặng lẽ trong cuốn sổ tay."
+                </blockquote>
+                <p class="text-right mt-2 text-sm text-gentle-rose">- Nguyễn Nhật Ánh</p>
+            </section>
+        </article>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="mt-auto p-4 text-center text-sm text-white bg-deep-rose shadow-inner">
+        <div class="contact-box">
+            <h3>Liên hệ qua</h3>
+            <a href="https://www.facebook.com/raunhot" class="footer-link text-[color:var(--secondary-color)]">Facebook</a>
+        </div>
+        
+        <p class="copyright">© Hà Nam Phương <i class="fas fa-heart text-soft-pink ml-1"></i></p>
+        
+    </footer>
+
+</body>
+
+</html>
